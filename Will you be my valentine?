@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>One Question</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f9f6f2;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      text-align: center;
+    }
+    .card {
+      background: white;
+      padding: 40px;
+      border-radius: 16px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+      max-width: 400px;
+    }
+    button {
+      margin: 15px;
+      padding: 12px 30px;
+      font-size: 16px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    .yes {
+      background: #e63946;
+      color: white;
+    }
+    .no {
+      background: #ddd;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <p>
+      Some days don’t feel random.<br>
+      This Saturday feels like one of them.
+    </p>
+
+    <p>
+      Valentine’s Day.<br>
+      Our Fatiha.<br>
+      One simple question.
+    </p>
+
+    <h3>Will you be my Valentine?</h3>
+
+    <button class="yes" onclick="yesAnswer()">Yes</button>
+    <button class="no" onclick="noAnswer()">No</button>
+  </div>
+
+  <script>
+    function yesAnswer() {
+      document.body.innerHTML =
+        "<h1>You just made this day unforgettable 💛</h1>";
+    }
+
+    function noAnswer() {
+      document.body.innerHTML =
+        "<h1>Still glad I asked 🤍</h1>";
+    }
+  </script>
+
+</body>
+</html>
